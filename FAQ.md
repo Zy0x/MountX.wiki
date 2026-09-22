@@ -150,4 +150,4 @@ Generally yes, but avoid running two apps that both manage bind-mounts for the s
 
 ---
 
-*For detailed configuration options, see [USAGE.md](USAGE.md). For installation help, see [INSTALL.md](INSTALL.md).*
+*For detailed configuration options, see the [[User-Guide|User Guide]]. For installation help, see the [[Installation-Guide|Installation Guide]].*

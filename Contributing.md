@@ -54,7 +54,7 @@ To produce a signed release APK locally:
    ```
 2. Run `.\gradlew.bat assembleRelease`.
 
-For CI signing setup, refer to [KEYSTORE_SETUP.md](../KEYSTORE_SETUP.md).
+For CI signing setup, refer to [KEYSTORE_SETUP.md](https://github.com/Zy0x/MountX/blob/main/KEYSTORE_SETUP.md).
 
 ---
 
@@ -217,4 +217,4 @@ Feature requests are welcome. Please describe the use case clearly — "why" mat
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the [MIT License](../LICENSE).
+By contributing, you agree that your contributions will be licensed under the [MIT License](https://github.com/Zy0x/MountX/blob/main/LICENSE).
