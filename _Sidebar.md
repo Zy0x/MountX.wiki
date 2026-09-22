@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Installation-Guide|Installation Guide]]
 * [[User-Guide|User Guide]]
+* [[Architecture|Architecture & Internals]]
 * [[FAQ|FAQ & Troubleshooting]]
 * [[Contributing|Contributing Guide]]
 
