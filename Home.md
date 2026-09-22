@@ -12,6 +12,7 @@ MountX is an open-source Android root utility and systemless companion module de
 |---|---|
 | **[[Installation-Guide\|Installation Guide]]** | Prerequisites, flashing the root module (Magisk / KernelSU / APatch), APK installation, and initial configuration |
 | **[[User-Guide\|User Guide]]** | Comprehensive manual covering all 5 tabs, granular storage categories, partition formatting tools, and the kernel I/O speed booster |
+| **[[Architecture\|Architecture & Internals]]** | Deep technical dive into kernel namespaces, VFS bind-mounts, I/O queue tuning, and block device subsystem |
 | **[[FAQ\|FAQ & Troubleshooting]]** | Solutions for crashes, storage recognition, filesystem choices, migration recovery, and common questions |
 | **[[Contributing\|Contributing Guide]]** | Developer guide, codebase architecture map, Jetpack Compose code style, and PR workflow |
 
